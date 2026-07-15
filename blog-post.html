@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Read full article details, coding tutorials, and developer insights.">
+  <title>Article Detail | Saurabh - Portfolio</title>
+  
+  <!-- Favicon Set -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://saurabh-9528.github.io/Portfolio/blog-post.html">
+  <meta property="og:title" content="Article Detail | Saurabh - Portfolio">
+  <meta property="og:description" content="Read full article details, coding tutorials, and developer insights.">
+  <meta property="og:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://saurabh-9528.github.io/Portfolio/blog-post.html">
+  <meta name="twitter:title" content="Article Detail | Saurabh - Portfolio">
+  <meta name="twitter:description" content="Read full article details, coding tutorials, and developer insights.">
+  <meta name="twitter:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@0.469.0"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+
+
+  <!-- Plausible Analytics (Alternative) -->
+  <!-- <script defer data-domain="saurabh.dev" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Reading Progress Bar -->
+  <div class="reading-progress-wrap" style="position: fixed; top: 0; left: 0; width: 100%; height: 4px; z-index: 9999; background: transparent;">
+    <div id="reading-progress-bar" style="width: 0%; height: 100%; background: linear-gradient(90deg, var(--accent), var(--accent-secondary));"></div>
+  </div>
+
+  <!-- Background Blobs -->
+  <div class="blur-blob blob-primary"></div>
+  <div class="blur-blob blob-secondary"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Saurabh<span>.</span><span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Layout -->
+  <main style="padding: var(--nav-height) 0 4rem;">
+    <div class="container">
+      
+      <!-- Back to blog navigation -->
+      <div class="back-to-blog-wrap" style="margin-top: 3rem; margin-bottom: 2rem;">
+        <a href="blog.html" class="back-blog-link" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--text-secondary); transition: color var(--transition-fast);">
+          <i data-lucide="arrow-left" style="width: 16px; height: 16px;"></i> Back to Blog Listing
+        </a>
+      </div>
+
+      <!-- Post Header -->
+      <header class="post-detail-header" style="margin-bottom: 4rem;">
+        <div id="article-tags" style="display: flex; gap: 0.5rem; margin-bottom: 1.5rem;">
+          <!-- Loaded dynamically -->
+        </div>
+        <h1 id="article-title" style="font-family: var(--font-headings); font-size: 3.2rem; font-weight: 700; line-height: 1.2; margin-bottom: 1.5rem; max-width: 900px;">
+          <!-- Loaded dynamically -->
+        </h1>
+        <div class="post-meta-details" style="display: flex; gap: 2rem; color: var(--text-muted); font-size: 0.95rem; font-weight: 500;">
+          <span style="display: inline-flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="calendar" style="width: 16px; height: 16px;"></i> <span id="article-date"></span>
+          </span>
+          <span style="display: inline-flex; align-items: center; gap: 0.5rem;">
+            <i data-lucide="clock" style="width: 16px; height: 16px;"></i> <span id="article-read-time"></span>
+          </span>
+        </div>
+      </header>
+
+      <!-- Grid layout: Article vs Table of Contents -->
+      <div class="post-layout-grid" style="display: grid; grid-template-columns: 1fr 280px; gap: 4rem;">
+        
+        <!-- Left Side: Article Body content -->
+        <article class="post-content-wrap">
+          <div id="blog-post-content" class="post-body-text">
+            <!-- Populated dynamically via JS -->
+          </div>
+
+          <!-- Bottom Navigation Links -->
+          <nav class="post-navigation-block" style="margin-top: 5rem; padding-top: 3rem; border-top: 1px solid var(--border-color); display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+            <!-- Prev Link -->
+            <a id="prev-post-btn" class="nav-post-card prev-card glass-card disabled" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem;">
+              <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 0.3rem;">
+                <i data-lucide="chevron-left" style="width: 14px; height: 14px;"></i> Previous Article
+              </span>
+              <span class="nav-label" style="font-family: var(--font-headings); font-weight: 600; font-size: 1.05rem; line-height: 1.4; color: var(--text-primary);">
+                No previous articles
+              </span>
+            </a>
+            <!-- Next Link -->
+            <a id="next-post-btn" class="nav-post-card next-card glass-card disabled" style="padding: 1.5rem; display: flex; flex-direction: column; gap: 0.5rem; text-align: right; align-items: flex-end;">
+              <span style="font-size: 0.8rem; color: var(--text-muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; display: inline-flex; align-items: center; gap: 0.3rem;">
+                Next Article <i data-lucide="chevron-right" style="width: 14px; height: 14px;"></i>
+              </span>
+              <span class="nav-label" style="font-family: var(--font-headings); font-weight: 600; font-size: 1.05rem; line-height: 1.4; color: var(--text-primary);">
+                No next articles
+              </span>
+            </a>
+          </nav>
+        </article>
+
+        <!-- Right Side: Sidebar TOC -->
+        <aside class="toc-sidebar" style="position: sticky; top: 100px; height: fit-content;">
+          <div class="toc-card glass-card" style="padding: 2rem;">
+            <h4 style="font-family: var(--font-headings); font-weight: 600; font-size: 1.1rem; margin-bottom: 1.5rem; border-bottom: 1px solid var(--border-color); padding-bottom: 0.75rem;">
+              Table of Contents
+            </h4>
+            <nav>
+              <ul id="toc-list" style="display: flex; flex-direction: column; gap: 1rem;">
+                <!-- Generated dynamically via JS -->
+              </ul>
+            </nav>
+          </div>
+        </aside>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <a href="index.html" class="logo">Saurabh<span>.</span><span class="logo-dot"></span></a>
+          <p class="footer-desc">Building elegant, high-performance web applications with a focus on clean code and exceptional user experience.</p>
+          <div class="social-links">
+            <a href="https://github.com/saurabh-9528" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/saurabh-tiwari-013780248" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="mailto:saurabhtiwari759901@gmail.com" class="social-icon" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="skills.html" class="footer-link">Skills</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-nav-title">Stay Updated</h4>
+          <p class="footer-desc">Subscribe to my newsletter for the latest coding tutorials, web dev articles, and insights.</p>
+          <form class="newsletter-form" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+            <input type="email" name="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email Address">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saurabh. All rights reserved.</p>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Custom Styles for Blog Post formatting and sticky sidebar -->
+  <style>
+    /* Tag header style */
+    .post-header-tag {
+      background-color: rgba(var(--accent-rgb), 0.1);
+      color: var(--accent);
+      font-size: 0.8rem;
+      font-weight: 600;
+      padding: 0.4rem 1rem;
+      border-radius: 30px;
+      border: 1px solid rgba(var(--accent-rgb), 0.15);
+    }
+    
+    /* Article visual formatting */
+    .post-content-wrap {
+      max-width: 750px;
+    }
+    
+    .post-body-text {
+      font-size: 1.1rem;
+      line-height: 1.8;
+      color: var(--text-secondary);
+    }
+    
+    .post-paragraph {
+      margin-bottom: 2rem;
+    }
+    
+    .post-heading-2 {
+      font-family: var(--font-headings);
+      color: var(--text-primary);
+      font-size: 1.85rem;
+      font-weight: 600;
+      margin: 3.5rem 0 1.5rem;
+      line-height: 1.3;
+    }
+    
+    /* Code Blocks styling */
+    .post-code-block {
+      background-color: var(--bg-secondary);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 1.5rem;
+      margin: 2rem 0;
+      overflow-x: auto;
+      font-family: 'Courier New', Courier, monospace;
+      font-size: 0.95rem;
+      line-height: 1.5;
+      color: var(--text-primary);
+    }
+    
+    /* Sidebar Table of Contents links */
+    .toc-link {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      display: inline-block;
+      transition: color var(--transition-fast), transform var(--transition-fast);
+    }
+    
+    .toc-link:hover, .toc-link.active {
+      color: var(--accent);
+      transform: translateX(3px);
+      font-weight: 500;
+    }
+    
+    /* Bottom Navigation cards */
+    .nav-post-card {
+      transition: transform var(--transition-normal), border-color var(--transition-normal);
+      cursor: pointer;
+    }
+    .nav-post-card:not(.disabled):hover {
+      transform: translateY(-5px);
+      border-color: var(--accent);
+    }
+    .nav-post-card.disabled {
+      opacity: 0.5;
+      cursor: not-allowed;
+      pointer-events: none;
+    }
+    
+    /* Back link style */
+    .back-blog-link:hover {
+      color: var(--text-primary) !important;
+    }
+    
+    @media screen and (max-width: 992px) {
+      .post-layout-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .toc-sidebar {
+        display: none !important;
+      }
+    }
+    
+    @media screen and (max-width: 550px) {
+      .post-navigation-block {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+      }
+      #article-title {
+        font-size: 2.2rem !important;
+      }
+    }
+  </style>
+
+  <!-- Reading Progress Bar JavaScript logic -->
+  <script>
+    window.addEventListener('scroll', () => {
+      const winScroll = document.documentElement.scrollTop || document.body.scrollTop;
+      const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
+      const scrolled = (winScroll / height) * 100;
+      const progressBar = document.getElementById('reading-progress-bar');
+      if (progressBar) {
+        progressBar.style.width = scrolled + '%';
+      }
+    });
+  </script>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/blog.js"></script>
+
+</body>
+</html>

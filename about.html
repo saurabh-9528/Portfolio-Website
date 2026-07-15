@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn more about Saurabh, his education, work experience, milestones, and personal coding interests.">
+  <title>About Me | Saurabh - Portfolio</title>
+  
+  <!-- Favicon Set -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saurabh-9528.github.io/Portfolio/about.html">
+  <meta property="og:title" content="About Me | Saurabh - Portfolio">
+  <meta property="og:description" content="Learn more about Saurabh, his education, work experience, milestones, and personal coding interests.">
+  <meta property="og:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://saurabh-9528.github.io/Portfolio/about.html">
+  <meta name="twitter:title" content="About Me | Saurabh - Portfolio">
+  <meta name="twitter:description" content="Learn more about Saurabh, his education, work experience, milestones, and personal coding interests.">
+  <meta name="twitter:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <!-- JSON-LD Structured Data for Google Search (Person) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Saurabh",
+    "url": "https://saurabh-9528.github.io/Portfolio",
+    "image": "https://saurabh-9528.github.io/Portfolio/assets/profile.jpg",
+    "jobTitle": "Software Engineer",
+    "sameAs": [
+      "https://github.com/saurabh-9528",
+      "https://linkedin.com/in/saurabh-tiwari-013780248"
+    ]
+  }
+  </script>
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@0.469.0"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+
+
+  <!-- Plausible Analytics (Alternative) -->
+  <!-- <script defer data-domain="saurabh.dev" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Background Blobs -->
+  <div class="blur-blob blob-primary"></div>
+  <div class="blur-blob blob-secondary"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Saurabh<span>.</span><span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link active">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link">Projects</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main style="overflow-x: hidden;">
+    
+    <!-- Profile & Bio Section -->
+    <section class="section about-intro">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Get to know me</span>
+          <h1 class="section-title">About <span>Myself</span></h1>
+        </div>
+        
+        <div class="about-grid" style="display: grid; grid-template-columns: 0.80fr 1.2fr; gap: 4rem; align-items: center;">
+          <!-- Bio Portrait Frame -->
+          <div class="about-img-frame" style="display: flex; justify-content: center;" data-aos="fade-right">
+            <div class="photo-wrapper glass-card" style="position: relative; width: 300px; height: 380px; border-radius: 24px; padding: 0.75rem; border-color: rgba(255, 255, 255, 0.12);">
+              <img src="assets/profile.jpg" alt="Saurabh" loading="lazy" style="width: 100%; height: 100%; object-fit: cover; border-radius: 18px; display: block;">
+              <!-- Hover dynamic element -->
+              <div class="photo-glow" style="position: absolute; top: -10px; left: -10px; width: calc(100% + 20px); height: calc(100% + 20px); border-radius: 28px; background: linear-gradient(135deg, var(--accent), var(--accent-secondary)); z-index: -1; opacity: 0.1; filter: blur(15px); transition: opacity 0.3s ease;"></div>
+            </div>
+          </div>
+          
+          <!-- Bio details -->
+          <div class="about-bio-details" data-aos="fade-left">
+            <h2 style="font-family: var(--font-headings); font-size: 2rem; font-weight: 600; margin-bottom: 1.5rem;">Designing robust architectures and crafting interactive user experiences.</h2>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 1.5rem; line-height: 1.7;">
+              I am a web designer and developer with a passion for constructing digital systems. I specialize in building responsive frontend user interfaces and structured backend logic.
+            </p>
+            <p style="color: var(--text-secondary); font-size: 1.05rem; margin-bottom: 2rem; line-height: 1.7;">
+              My approach focuses on clean coding practices, fast performance optimization, and visually harmonious styling. I love problem solving, contributing to open-source software, and tracking the latest web technology trends.
+            </p>
+            
+            <div style="display: flex; gap: 1.5rem; flex-wrap: wrap; margin-bottom: 2.5rem;">
+              <a href="#" class="btn btn-primary view-resume-btn">
+                Preview Resume <i data-lucide="eye" style="width: 18px; height: 18px;"></i>
+              </a>
+              <a href="assets/resume.pdf" download class="btn btn-secondary">
+                Download Resume <i data-lucide="download" style="width: 18px; height: 18px;"></i>
+              </a>
+            </div>
+            
+            <div class="quick-facts-box" style="display: grid; grid-template-columns: repeat(2, 1fr); gap: 1.5rem;">
+              <div class="fact-item" style="display: flex; gap: 0.8rem; align-items: center;">
+                <i data-lucide="map-pin" style="color: var(--accent); width: 20px; height: 20px;"></i>
+                <span style="font-size: 0.95rem; font-weight: 500;">Based in India</span>
+              </div>
+              <div class="fact-item" style="display: flex; gap: 0.8rem; align-items: center;">
+                <i data-lucide="graduation-cap" style="color: var(--accent); width: 20px; height: 20px;"></i>
+                <span style="font-size: 0.95rem; font-weight: 500;">Computer Science Graduate</span>
+              </div>
+              <div class="fact-item" style="display: flex; gap: 0.8rem; align-items: center;">
+                <i data-lucide="briefcase" style="color: var(--accent); width: 20px; height: 20px;"></i>
+                <span style="font-size: 0.95rem; font-weight: 500;">Open for Remote Roles</span>
+              </div>
+              <div class="fact-item" style="display: flex; gap: 0.8rem; align-items: center;">
+                <i data-lucide="code" style="color: var(--accent); width: 20px; height: 20px;"></i>
+                <span style="font-size: 0.95rem; font-weight: 500;">JavaScript Specialist</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Timeline / Journey Section -->
+    <section class="section about-timeline" style="background-color: var(--bg-secondary); border-top: 1px solid var(--border-color); border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">My professional journey</span>
+          <h2 class="section-title">Timeline & <span>Milestones</span></h2>
+        </div>
+        
+        <div class="timeline-container" style="position: relative; max-width: 800px; margin: 0 auto;">
+          <!-- Central Line -->
+          <div class="timeline-line" style="position: absolute; left: 50%; top: 0; width: 2px; height: 100%; background: linear-gradient(to bottom, var(--accent), var(--accent-secondary)); transform: translateX(-50%); opacity: 0.3;"></div>
+          
+          <!-- Timeline Card 1 -->
+          <div class="timeline-item left-item" style="position: relative; margin-bottom: 4rem; width: 50%; padding-right: 3rem; text-align: right;" data-aos="fade-right">
+            <div class="timeline-dot" style="position: absolute; right: -8px; top: 12px; width: 16px; height: 16px; border-radius: 50%; background-color: var(--accent); border: 3px solid var(--bg-primary); z-index: 2;"></div>
+            <div class="timeline-date" style="font-family: var(--font-headings); font-weight: 700; color: var(--accent); font-size: 1.1rem; margin-bottom: 0.5rem;">2024 - Present</div>
+            <div class="timeline-content glass-card" style="padding: 2rem; display: inline-block; text-align: left;">
+              <h3 style="font-family: var(--font-headings); font-weight: 600; font-size: 1.25rem;">Software Engineer & Freelancer</h3>
+              <span style="font-size: 0.85rem; color: var(--accent-secondary); font-weight: 500; display: block; margin-bottom: 1rem;">Freelance & Independent Contracts</span>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Building robust server infrastructure, managing cloud pipelines, and implementing rich responsive features using client-side JavaScript APIs. Handling client contracts for bespoke UI work.</p>
+            </div>
+          </div>
+          
+          <!-- Timeline Card 2 -->
+          <div class="timeline-item right-item" style="position: relative; margin-bottom: 4rem; width: 50%; margin-left: 50%; padding-left: 3rem; text-align: left;" data-aos="fade-left">
+            <div class="timeline-dot" style="position: absolute; left: -8px; top: 12px; width: 16px; height: 16px; border-radius: 50%; background-color: var(--accent-secondary); border: 3px solid var(--bg-primary); z-index: 2;"></div>
+            <div class="timeline-date" style="font-family: var(--font-headings); font-weight: 700; color: var(--accent-secondary); font-size: 1.1rem; margin-bottom: 0.5rem;">2022 - 2024</div>
+            <div class="timeline-content glass-card" style="padding: 2rem;">
+              <h3 style="font-family: var(--font-headings); font-weight: 600; font-size: 1.25rem;">Personal Project Developer & Self-Learning</h3>
+              <span style="font-size: 0.85rem; color: var(--accent); font-weight: 500; display: block; margin-bottom: 1rem;">Independent Studies</span>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Dedicated time to mastering advanced JavaScript, modern CSS architectures, and web application design. Built and published several interactive open-source projects.</p>
+            </div>
+          </div>
+          
+          <!-- Timeline Card 3 -->
+          <div class="timeline-item left-item" style="position: relative; margin-bottom: 2rem; width: 50%; padding-right: 3rem; text-align: right;" data-aos="fade-right">
+            <div class="timeline-dot" style="position: absolute; right: -8px; top: 12px; width: 16px; height: 16px; border-radius: 50%; background-color: var(--accent); border: 3px solid var(--bg-primary); z-index: 2;"></div>
+            <div class="timeline-date" style="font-family: var(--font-headings); font-weight: 700; color: var(--accent); font-size: 1.1rem; margin-bottom: 0.5rem;">2019 - 2022</div>
+            <div class="timeline-content glass-card" style="padding: 2rem; display: inline-block; text-align: left;">
+              <h3 style="font-family: var(--font-headings); font-weight: 600; font-size: 1.25rem;">Bachelor of Computer Science</h3>
+              <span style="font-size: 0.85rem; color: var(--accent-secondary); font-weight: 500; display: block; margin-bottom: 1rem;">State Tech University</span>
+              <p style="color: var(--text-secondary); font-size: 0.95rem;">Studied algorithms, databases, design structures, software development processes, and human-computer interactions.</p>
+            </div>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications & Achievements Section -->
+    <section class="section about-certifications" style="border-bottom: 1px solid var(--border-color);">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <span class="section-subtitle">Credentials</span>
+          <h2 class="section-title">Certifications & <span>Achievements</span></h2>
+        </div>
+
+        <div class="certifications-grid" data-aos="fade-up">
+          <!-- Cert 1 -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-wrap">
+              <i data-lucide="award"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Full-Stack Web Development</h3>
+              <span class="cert-issuer">Udemy / Coursera</span>
+              <p class="cert-desc">Comprehensive training in modern frontend frameworks (React, JavaScript), backend server platforms (Node.js, Express), and databases.</p>
+            </div>
+          </div>
+
+          <!-- Cert 2 -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-wrap">
+              <i data-lucide="trophy"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Smart India Hackathon Participant</h3>
+              <span class="cert-issuer">Ministry of Education, India</span>
+              <p class="cert-desc">Built a collaborative working prototype solving real-world government department problems in a high-pressure 36-hour hackathon coding sprint.</p>
+            </div>
+          </div>
+
+          <!-- Cert 3 -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-wrap">
+              <i data-lucide="shield-check"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Google Analytics & SEO Certification</h3>
+              <span class="cert-issuer">Google Career Certificates</span>
+              <p class="cert-desc">Hands-on learning of crawler SEO behaviors, page load speed optimizations, and JSON-LD structured data implementation parameters.</p>
+            </div>
+          </div>
+
+          <!-- Cert 4 -->
+          <div class="cert-card glass-card">
+            <div class="cert-badge-wrap">
+              <i data-lucide="database"></i>
+            </div>
+            <div class="cert-info">
+              <h3>Database Management & SQL</h3>
+              <span class="cert-issuer">NPTEL Online Certification</span>
+              <p class="cert-desc">Advanced certification in SQL databases, query execution plans, normalization, transactional integrity, and ETL pipelines.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- GitHub Activity & Stats Section -->
+    <section class="section github-stats-section" style="background-color: var(--bg-secondary); border-bottom: 1px solid var(--border-color); padding: 6rem 0;">
+      <div class="container">
+        <div class="section-title-wrap" data-aos="fade-up">
+          <span class="section-subtitle">Code Activity</span>
+          <h2 class="section-title">GitHub <span>Statistics</span></h2>
+        </div>
+
+        <div class="github-widgets-container" data-aos="fade-up">
+          <!-- Widget 1: General Stats -->
+          <div class="github-widget-card glass-card">
+            <img src="https://github-readme-stats.vercel.app/api?username=saurabh-9528&show_icons=true&theme=tokyonight&hide_border=true&bg_color=111827&title_color=8b5cf6&icon_color=06b6d4&text_color=9ca3af" alt="Saurabh's GitHub Stats" loading="lazy">
+          </div>
+          <!-- Widget 2: Top Languages -->
+          <div class="github-widget-card glass-card">
+            <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saurabh-9528&layout=compact&theme=tokyonight&hide_border=true&bg_color=111827&title_color=8b5cf6&text_color=9ca3af" alt="Saurabh's Top Languages" loading="lazy">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Personal Hobbies/Interests Grid -->
+    <section class="section about-interests">
+      <div class="container">
+        <div class="section-title-wrap">
+          <span class="section-subtitle">Beyond the keyboard</span>
+          <h2 class="section-title">Hobbies & <span>Interests</span></h2>
+        </div>
+        
+        <div class="interests-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem;">
+          
+          <!-- Interest Card 1 -->
+          <div class="interest-card glass-card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;" data-aos="fade-up">
+            <div class="interest-icon-wrap" style="width: 60px; height: 60px; border-radius: 50%; background-color: rgba(139, 92, 246, 0.1); border: 1px solid rgba(139, 92, 246, 0.2); display: flex; align-items: center; justify-content: center; color: var(--accent); margin-bottom: 1.5rem;">
+              <i data-lucide="coffee"></i>
+            </div>
+            <h3 style="font-family: var(--font-headings); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem;">Coffee & Coding</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Believer that fine code is fueled by single-origin pour-overs, perfectly brewed beans, and espresso shots.</p>
+          </div>
+          
+          <!-- Interest Card 2 -->
+          <div class="interest-card glass-card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;" data-aos="fade-up" data-aos-delay="100">
+            <div class="interest-icon-wrap" style="width: 60px; height: 60px; border-radius: 50%; background-color: rgba(6, 182, 212, 0.1); border: 1px solid rgba(6, 182, 212, 0.2); display: flex; align-items: center; justify-content: center; color: var(--accent-secondary); margin-bottom: 1.5rem;">
+              <i data-lucide="mountain"></i>
+            </div>
+            <h3 style="font-family: var(--font-headings); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem;">Hiking & Outdoor</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Love offline excursions, mountain treks, trail hiking, and exploring nature settings for creative resets.</p>
+          </div>
+          
+          <!-- Interest Card 3 -->
+          <div class="interest-card glass-card" style="padding: 2.5rem; text-align: center; display: flex; flex-direction: column; align-items: center; justify-content: center;" data-aos="fade-up" data-aos-delay="200">
+            <div class="interest-icon-wrap" style="width: 60px; height: 60px; border-radius: 50%; background-color: rgba(139, 92, 246, 0.1); border: 1px solid rgba(139, 92, 246, 0.2); display: flex; align-items: center; justify-content: center; color: var(--accent); margin-bottom: 1.5rem;">
+              <i data-lucide="book-open"></i>
+            </div>
+            <h3 style="font-family: var(--font-headings); font-size: 1.2rem; font-weight: 600; margin-bottom: 0.75rem;">Learning & Reading</h3>
+            <p style="color: var(--text-secondary); font-size: 0.9rem;">Constantly exploring technical literature, system architectures, biographies, and articles about new technology.</p>
+          </div>
+          
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <a href="index.html" class="logo">Saurabh<span>.</span><span class="logo-dot"></span></a>
+          <p class="footer-desc">Building elegant, high-performance web applications with a focus on clean code and exceptional user experience.</p>
+          <div class="social-links">
+            <a href="https://github.com/saurabh-9528" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/saurabh-tiwari-013780248" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="mailto:saurabhtiwari759901@gmail.com" class="social-icon" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="skills.html" class="footer-link">Skills</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-nav-title">Stay Updated</h4>
+          <p class="footer-desc">Subscribe to my newsletter for the latest coding tutorials, web dev articles, and insights.</p>
+          <form class="newsletter-form" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+            <input type="email" name="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email Address">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saurabh. All rights reserved.</p>
+
+      </div>
+    </div>
+  </footer>
+  <!-- Resume Modal -->
+  <div class="resume-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="resume-modal-card glass-card">
+      <div class="resume-modal-header">
+        <h3 class="resume-modal-title" id="resume-modal-title">Resume Preview</h3>
+        <button class="resume-modal-close-btn" aria-label="Close modal">
+          <i data-lucide="x" style="width: 18px; height: 18px;"></i>
+        </button>
+      </div>
+      <div class="resume-iframe-container">
+        <iframe src="assets/resume.pdf" class="resume-iframe" title="Resume Document"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Style Tweaks for About Page Layouts -->
+  <style>
+    @media screen and (max-width: 992px) {
+      .about-grid {
+        grid-template-columns: 1fr !important;
+        gap: 3rem !important;
+      }
+      .about-img-frame {
+        order: -1;
+      }
+      .interests-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 1.5rem !important;
+      }
+    }
+    
+    @media screen and (max-width: 768px) {
+      .timeline-line {
+        left: 20px !important;
+      }
+      .timeline-item {
+        width: 100% !important;
+        padding-left: 3rem !important;
+        padding-right: 0 !important;
+        text-align: left !important;
+        margin-left: 0 !important;
+      }
+      .timeline-dot {
+        left: 12px !important;
+        right: auto !important;
+      }
+      .left-item .timeline-content {
+        text-align: left !important;
+      }
+      .interests-grid {
+        grid-template-columns: 1fr !important;
+      }
+    }
+  </style>
+
+  <!-- Scripts -->
+  <script src="js/main.js"></script>
+
+</body>
+</html>

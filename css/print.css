@@ -1,0 +1,235 @@
+/* --- print.css - Professional Print Stylesheet --- */
+
+@media print {
+  /* Page settings */
+  @page {
+    size: A4;
+    margin: 1.5cm;
+  }
+
+  /* Reset default colors and backgrounds for printing */
+  *,
+  *::before,
+  *::after {
+    background: transparent !important;
+    color: #000000 !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: none !important;
+    animation: none !important;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
+    font-size: 11pt !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Hiding non-printable items */
+  .header,
+  .footer,
+  .custom-cursor,
+  .custom-cursor-dot,
+  .preloader,
+  .blur-blob,
+  .btn,
+  .theme-toggle-btn,
+  .mobile-nav-toggle,
+  .floating-badge,
+  .photo-glow,
+  .form-success-overlay,
+  .resume-modal,
+  .newsletter-form,
+  .footer-newsletter,
+  .back-link,
+  .github-stats-section,
+  .experience-badge,
+  .mesh-element {
+    display: none !important;
+  }
+
+  /* Structural modifications */
+  .container {
+    width: 100% !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  main {
+    padding: 0 !important;
+    margin: 0 !important;
+  }
+
+  /* About/Resume page formatting */
+  .about-grid {
+    display: block !important;
+  }
+
+  .about-img-frame {
+    display: none !important; /* Hide picture in printing to save ink */
+  }
+
+  .about-bio-details {
+    width: 100% !important;
+  }
+
+  .about-bio-details h1, 
+  .about-bio-details h2 {
+    color: #000000 !important;
+    page-break-after: avoid;
+  }
+
+  .quick-facts-box {
+    display: grid !important;
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 0.5rem !important;
+    margin-bottom: 1.5rem !important;
+    border-bottom: 1px solid #ddd !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .fact-item i {
+    display: none !important; /* Hide icons in print */
+  }
+
+  /* Timelines / Journey Section */
+  .timeline-container {
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .timeline-line {
+    display: none !important;
+  }
+
+  .timeline-item {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    text-align: left !important;
+    page-break-inside: avoid;
+    break-inside: avoid;
+    margin-bottom: 1.5rem !important;
+    border-bottom: 1px dashed #ddd !important;
+    padding-bottom: 1rem !important;
+  }
+
+  .timeline-item:last-child {
+    border-bottom: none !important;
+  }
+
+  .timeline-dot {
+    display: none !important;
+  }
+
+  .timeline-date {
+    font-size: 10pt !important;
+    font-weight: bold !important;
+    color: #333333 !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .timeline-content {
+    border: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .timeline-content h3 {
+    font-size: 12pt !important;
+    margin-bottom: 0.25rem !important;
+  }
+
+  .timeline-content span {
+    font-style: italic !important;
+    color: #555555 !important;
+    margin-bottom: 0.5rem !important;
+    display: block !important;
+  }
+
+  /* Certifications section */
+  .certifications-grid {
+    display: block !important;
+  }
+
+  .cert-card {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border: none !important;
+    border-bottom: 1px solid #eee !important;
+    padding: 0.75rem 0 !important;
+    margin-bottom: 0.75rem !important;
+    background: transparent !important;
+    display: flex !important;
+    flex-direction: column !important;
+  }
+
+  .cert-card:last-child {
+    border-bottom: none !important;
+  }
+
+  .cert-badge-wrap {
+    display: none !important;
+  }
+
+  .cert-info h3 {
+    font-size: 11pt !important;
+    margin-bottom: 0.15rem !important;
+  }
+
+  .cert-issuer {
+    font-size: 9pt !important;
+    color: #444 !important;
+    font-weight: bold !important;
+  }
+
+  /* Skills Page & Section */
+  .skills-category {
+    page-break-inside: avoid;
+    break-inside: avoid;
+    border: 1px solid #ccc !important;
+    padding: 1rem !important;
+    margin-bottom: 1.5rem !important;
+  }
+
+  .skill-progress-bar {
+    border: 1px solid #000 !important;
+    background: #fff !important;
+    height: 10px !important;
+  }
+
+  .skill-progress-fill {
+    background: #333 !important;
+  }
+
+  /* Section Title Formatting */
+  .section-title-wrap {
+    margin-bottom: 2rem !important;
+    text-align: left !important;
+    page-break-after: avoid;
+  }
+
+  .section-title {
+    font-size: 18pt !important;
+    border-bottom: 2px solid #000 !important;
+    padding-bottom: 0.3rem !important;
+  }
+
+  .section-title span {
+    color: #000000 !important;
+  }
+
+  .section-subtitle {
+    font-size: 9pt !important;
+    text-transform: uppercase !important;
+    color: #555 !important;
+    display: block !important;
+    margin-bottom: 0.25rem !important;
+  }
+}

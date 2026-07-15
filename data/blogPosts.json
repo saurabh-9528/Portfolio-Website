@@ -1,0 +1,149 @@
+[
+  {
+    "id": "mastering-css-grid",
+    "title": "Mastering CSS Grid: Building Complex Layouts with Ease",
+    "date": "June 15, 2026",
+    "readTime": "6 min read",
+    "excerpt": "Learn the core concepts of CSS Grid, from tracks and grid lines to advanced responsive design techniques like auto-fit, auto-fill, and minmax().",
+    "tags": ["CSS", "Frontend", "Design"],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "For years, web developers struggled with layout hacks. We used tables, floats, inline-blocks, and flexbox—often stretching tools beyond their intended purposes. While Flexbox is amazing for 1D layouts, CSS Grid Layout was designed specifically for two-dimensional structures (columns and rows simultaneously)."
+      },
+      {
+        "type": "heading-2",
+        "text": "The Grid Container and Tracks"
+      },
+      {
+        "type": "paragraph",
+        "text": "To create a grid, we start by defining a container with `display: grid` or `display: inline-grid`. Once set, we define our columns and rows using the fractional (`fr`) unit. This unit represents a fraction of the free space in the grid container."
+      },
+      {
+        "type": "code",
+        "language": "css",
+        "text": ".grid-container {\n  display: grid;\n  grid-template-columns: 1fr 2fr 1fr;\n  gap: 20px;\n}"
+      },
+      {
+        "type": "heading-2",
+        "text": "Making it Responsive with Auto-Fit and Minmax"
+      },
+      {
+        "type": "paragraph",
+        "text": "One of the most powerful features of CSS Grid is the ability to build responsive cards without writing media queries. By combining the `repeat()` function with `auto-fit` (or `auto-fill`) and the `minmax()` function, grid cells wrap dynamically."
+      },
+      {
+        "type": "code",
+        "language": "css",
+        "text": ".grid-responsive {\n  display: grid;\n  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));\n  gap: 1.5rem;\n}"
+      },
+      {
+        "type": "paragraph",
+        "text": "With this short snippet, your columns will automatically adapt to screens of any size. If the viewport is wide enough, you will see multiple columns; as the screen shrinks, columns will wrap and distribute space proportionally."
+      },
+      {
+        "type": "heading-2",
+        "text": "Conclusion"
+      },
+      {
+        "type": "paragraph",
+        "text": "CSS Grid is a fundamental tool for modern web layout systems. By styling from the container level, it simplifies responsiveness, reduces standard media query clutter, and enables creative designs that were previously impossible to build cleanly."
+      }
+    ]
+  },
+  {
+    "id": "vanilla-js-performance",
+    "title": "Optimizing Vanilla JavaScript Code for Maximum Performance",
+    "date": "May 28, 2026",
+    "readTime": "8 min read",
+    "excerpt": "Stop wasting precious bytes. Discover how to write efficient, lightweight client-side JavaScript using event delegation, DOM fragments, and intersection observers.",
+    "tags": ["JavaScript", "Performance", "Coding"],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Modern frameworks carry overhead that can impact page-load speed, particularly on lower-powered mobile devices or slower connections. Writing vanilla JavaScript offers the ultimate performance, but only if you write it cleanly. Unoptimized selectors, memory leaks, and excessive DOM manipulations can slow down your site rapidly."
+      },
+      {
+        "type": "heading-2",
+        "text": "1. Leverage Event Delegation"
+      },
+      {
+        "type": "paragraph",
+        "text": "If you have a grid of 100 project cards, adding an event listener to each card is highly inefficient. Instead, attach a single event listener to the parent container and evaluate the target during the bubbling phase."
+      },
+      {
+        "type": "code",
+        "language": "javascript",
+        "text": "// Good approach: Single listener\nconst container = document.querySelector('.card-grid');\ncontainer.addEventListener('click', (event) => {\n  const card = event.target.closest('.card');\n  if (card) {\n    handleCardClick(card.dataset.id);\n  }\n});"
+      },
+      {
+        "type": "heading-2",
+        "text": "2. Batch DOM Updates with Document Fragments"
+      },
+      {
+        "type": "paragraph",
+        "text": "Every time you append an element to the DOM, the browser performs a layout reflow. If you are rendering 20 articles dynamically, do not append them one by one. Build them inside an offscreen `DocumentFragment` first, then append that fragment to the DOM in a single action."
+      },
+      {
+        "type": "code",
+        "language": "javascript",
+        "text": "const fragment = document.createDocumentFragment();\nposts.forEach(post => {\n  const el = document.createElement('div');\n  el.textContent = post.title;\n  fragment.appendChild(el);\n});\ndocument.getElementById('post-list').appendChild(fragment);"
+      },
+      {
+        "type": "heading-2",
+        "text": "3. Animate Smoothly with RequestAnimationFrame"
+      },
+      {
+        "type": "paragraph",
+        "text": "For custom scrolling or custom cursors, do not bind complex logic directly to the scroll or mousemove events. These events can trigger 100+ times per second, clogging the main thread. Instead, throttle operations or align them with the browser repaint cycle via requestAnimationFrame."
+      },
+      {
+        "type": "paragraph",
+        "text": "By applying these minor adjustments, your vanilla JS scripts will execute in fractions of a millisecond, keeping CPU consumption low and responsiveness exceptionally high."
+      }
+    ]
+  },
+  {
+    "id": "designing-for-dark-mode",
+    "title": "Designing the Perfect Dark Mode: Color Contrast & Saturation",
+    "date": "April 10, 2026",
+    "readTime": "5 min read",
+    "excerpt": "Dark mode isn't just about swapping white for black. Explore how HSL palettes, font weights, and contrast ratios play a key role in readability.",
+    "tags": ["UX/UI", "Design", "CSS"],
+    "body": [
+      {
+        "type": "paragraph",
+        "text": "Dark mode has transitioned from a developer preference to an essential design standard. However, simply setting your background color to pure black (#000000) and your text to pure white (#ffffff) creates harsh contrast, leading to severe eye strain."
+      },
+      {
+        "type": "heading-2",
+        "text": "Avoid Pure Black and Pure White"
+      },
+      {
+        "type": "paragraph",
+        "text": "Pure black makes white text vibrate and halo on screen. Opt instead for deep grays, slates, or dark blues (e.g. HSL values around 220, 20%, 10%). For text, use off-white tones like light gray or cream. This reduces contrast ratios to a comfortable level for prolonged reading."
+      },
+      {
+        "type": "heading-2",
+        "text": "Adjusting Accents & Saturation"
+      },
+      {
+        "type": "paragraph",
+        "text": "Saturated primary colors that look vibrant on a white background can feel blinding on dark surfaces. When transitioning to a dark theme, desaturate your accent colors or shift their hues slightly to maintain readability and pleasant visual hierarchy."
+      },
+      {
+        "type": "code",
+        "language": "css",
+        "text": "/* Light mode vs Dark mode HSL adjustment */\n:root {\n  --accent: hsl(260, 85%, 55%); /* Bright violet */\n}\n\nbody.dark-mode {\n  --accent: hsl(260, 85%, 65%); /* Slightly desaturated, lighter violet */\n}"
+      },
+      {
+        "type": "heading-2",
+        "text": "Check Accessibility Standards"
+      },
+      {
+        "type": "paragraph",
+        "text": "Always aim for the WCAG AA contrast ratio of at least 4.5:1 for normal text and 3:1 for large text. Testing your design with accessibility tools in the browser ensures that users with visual impairments can digest your portfolio's content comfortably in all lighting environments."
+      }
+    ]
+  }
+]

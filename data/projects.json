@@ -1,0 +1,78 @@
+[
+  {
+    "id": "ecommerce",
+    "title": "E-Commerce Product Page",
+    "subtitle": "A high-performance product page interface featuring interactive cart status updates, image galleries, and fully responsive grid styling.",
+    "category": "Web Applications",
+    "tech": ["HTML5", "CSS Grid/Flexbox", "ES6 JavaScript", "Local Storage"],
+    "icon": "shopping-bag",
+    "bgGradient": "linear-gradient(135deg, var(--accent), rgba(139,92,246,0.3))",
+    "problem": "Traditional e-commerce frontends often suffer from sluggish interface responses, lack of transition smoothness, and complex cart-state sync processes. The challenge was to build an online product detail interface that behaves like a modern single-page application with micro-interactions.",
+    "solution": "Developed a modular frontend design with HSL color parameters, absolute layout responsiveness, and full local-storage synchronization. Integrated dynamic DOM manipulators for quantity controls, and image lightboxes.",
+    "features": [
+      "Real-time item count adjustments and total calculations.",
+      "CSS Variable-based light/dark style parameters.",
+      "Interactive image gallery and modal lightboxes.",
+      "Persistent cart state across browser sessions."
+    ],
+    "liveUrl": "https://saurabh-9528.github.io/E-commerce-Product-Page",
+    "codeUrl": "https://github.com/saurabh-9528/E-commerce-Product-Page"
+  },
+  {
+    "id": "parser",
+    "title": "College Timetable Generator",
+    "subtitle": "A web application that creates a clash-free weekly schedule with lunch break logic and PDF/CSV export.",
+    "category": "Web Applications",
+    "tech": ["HTML5", "CSS Grid/Flexbox", "ES6 JavaScript", "PDF/CSV Exporters"],
+    "icon": "calendar",
+    "bgGradient": "linear-gradient(135deg, var(--accent-secondary), rgba(6,182,212,0.3))",
+    "problem": "Creating a structured weekly timetable in colleges is manually intensive and prone to scheduling clashes or missing lunch breaks for instructors and class sessions.",
+    "solution": "Developed a client-side algorithm using JavaScript to construct clash-free timetables dynamically. Integrated support for custom breaks, lunch times, and instant file export in PDF and CSV format.",
+    "features": [
+      "Clash-free weekly schedule generator algorithm.",
+      "Automated lunch break logic and slot allocations.",
+      "Direct PDF and CSV data export functionality.",
+      "Responsive layout for mobile and desktop."
+    ],
+    "liveUrl": "https://saurabh-9528.github.io/College-Timetable-Generator",
+    "codeUrl": "https://github.com/saurabh-9528/College-Timetable-Generator"
+  },
+  {
+    "id": "animator",
+    "title": "Weather Application",
+    "subtitle": "A real-time weather application fetching data from OpenWeatherMap API with custom UI cards, search suggestions, and dynamic graphics.",
+    "category": "Web Applications",
+    "tech": ["HTML5", "CSS3", "JavaScript", "OpenWeatherMap API"],
+    "icon": "cloud-sun",
+    "bgGradient": "linear-gradient(135deg, var(--accent), rgba(139,92,246,0.3))",
+    "problem": "Weather portals are often overloaded with ads, load slowly, and fail to provide clean, instant weather metrics in a simple mobile-friendly layout.",
+    "solution": "Created a lightweight web portal fetching live JSON metrics from OpenWeatherMap. Designed condition-based responsive cards with custom icons and local data caches for search speed.",
+    "features": [
+      "Real-time weather data metrics (humidity, min/max temp).",
+      "Dynamic weather graphics based on condition codes.",
+      "Interactive search query caching and suggestions.",
+      "Optimized loading time with vanilla JS integrations."
+    ],
+    "liveUrl": "https://saurabh-9528.github.io/Weather-Application",
+    "codeUrl": "https://github.com/saurabh-9528/Weather-Application"
+  },
+  {
+    "id": "todo",
+    "title": "Interactive To-Do Workspace",
+    "subtitle": "A clean task manager dashboard with custom category tags, title search filtering, and persistent browser storage.",
+    "category": "Web Applications",
+    "tech": ["HTML5", "CSS Grid/Flexbox", "Local Storage", "Vanilla JS"],
+    "icon": "layout-dashboard",
+    "bgGradient": "linear-gradient(135deg, var(--accent-secondary), rgba(6,182,212,0.3))",
+    "problem": "Standard to-do items get cluttered quickly without categories or status states, and lack data persistence across browser tabs or windows.",
+    "solution": "Built a structured dashboard with status sections (All, Completed, Pending), inline editing options, search query filters, and LocalStorage data synchronization.",
+    "features": [
+      "Real-time task addition, editing, and removal controls.",
+      "Filter views for All, Completed, and Pending items.",
+      "Persistent state tracking using browser LocalStorage.",
+      "Responsive CSS layout design."
+    ],
+    "liveUrl": "https://saurabh-9528.github.io/To-Do-Webpage",
+    "codeUrl": "https://github.com/saurabh-9528/To-Do-Webpage"
+  }
+]

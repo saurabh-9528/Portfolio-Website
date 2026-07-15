@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="View detailed project case study, problem statements, solutions, and technologies.">
+  <title>Project Case Study | Saurabh - Portfolio</title>
+  
+  <!-- Favicon Set -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@0.469.0"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+
+
+  <!-- Plausible Analytics (Alternative) -->
+  <!-- <script defer data-domain="saurabh.dev" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Background Blobs -->
+  <div class="blur-blob blob-primary"></div>
+  <div class="blur-blob blob-secondary"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Saurabh<span>.</span><span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main style="padding: var(--nav-height) 0 4rem;">
+    <div class="container">
+      
+      <!-- Back Link -->
+      <div style="margin-top: 3rem; margin-bottom: 2rem;">
+        <a href="projects.html" style="display: inline-flex; align-items: center; gap: 0.5rem; font-weight: 600; color: var(--text-secondary); transition: color var(--transition-fast);">
+          <i data-lucide="arrow-left" style="width: 16px; height: 16px;"></i> Back to Projects
+        </a>
+      </div>
+
+      <!-- Project Hero Header -->
+      <header style="margin-bottom: 4.5rem;" data-aos="fade-up">
+        <div id="project-category" style="background: rgba(139, 92, 246, 0.1); color: var(--accent); padding: 0.4rem 1rem; border-radius: 30px; font-size: 0.8rem; font-weight: 600; display: inline-block; margin-bottom: 1.25rem; border: 1px solid rgba(139, 92, 246, 0.2);">
+          <!-- Loaded dynamically -->
+        </div>
+        <h1 id="project-title" style="font-family: var(--font-headings); font-size: 3.5rem; font-weight: 700; line-height: 1.1; margin-bottom: 1.5rem;">
+          <!-- Loaded dynamically -->
+        </h1>
+        <p id="project-subtitle" style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; line-height: 1.6;">
+          <!-- Loaded dynamically -->
+        </p>
+      </header>
+
+      <!-- Grid Content -->
+      <div style="display: grid; grid-template-columns: 1.3fr 0.7fr; gap: 4rem; align-items: start;">
+        
+        <!-- Left Side: Problem & Solution -->
+        <div style="display: flex; flex-direction: column; gap: 3.5rem;" data-aos="fade-right">
+          
+          <!-- Image Banner -->
+          <div id="project-visual-banner" style="height: 320px; border-radius: 20px; display: flex; align-items: center; justify-content: center; color: #fff; box-shadow: var(--card-shadow); border: 1px solid var(--border-color); overflow: hidden; position: relative;">
+            <!-- Background mesh -->
+            <div style="position: absolute; width: 150%; height: 150%; background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, transparent 60%); opacity: 0.2; animation: spin 20s linear infinite;"></div>
+            <i id="project-hero-icon" data-lucide="package" style="width: 80px; height: 80px; filter: drop-shadow(0 8px 16px rgba(0,0,0,0.2)); position: relative; z-index: 2;"></i>
+          </div>
+
+          <!-- Problem Block -->
+          <div>
+            <h2 style="font-family: var(--font-headings); font-size: 1.8rem; font-weight: 600; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.75rem;">
+              <i data-lucide="alert-circle" style="color: #ef4444; width: 24px; height: 24px;"></i> Problem Statement
+            </h2>
+            <p id="project-problem" style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7;">
+              <!-- Loaded dynamically -->
+            </p>
+          </div>
+
+          <!-- Solution Block -->
+          <div>
+            <h2 style="font-family: var(--font-headings); font-size: 1.8rem; font-weight: 600; margin-bottom: 1.2rem; display: flex; align-items: center; gap: 0.75rem;">
+              <i data-lucide="check-circle-2" style="color: #10b981; width: 24px; height: 24px;"></i> Solution & Architecture
+            </h2>
+            <p id="project-solution" style="color: var(--text-secondary); font-size: 1.05rem; line-height: 1.7; margin-bottom: 2rem;">
+              <!-- Loaded dynamically -->
+            </p>
+            
+            <h3 style="font-family: var(--font-headings); font-size: 1.25rem; font-weight: 600; margin-bottom: 1rem;">Key Features implemented:</h3>
+            <ul id="project-features" style="display: flex; flex-direction: column; gap: 0.8rem; color: var(--text-secondary); padding-left: 0.5rem;">
+              <!-- Loaded dynamically -->
+            </ul>
+          </div>
+
+        </div>
+
+        <!-- Right Side: Sidebar -->
+        <aside style="position: sticky; top: 100px; display: flex; flex-direction: column; gap: 2rem;" data-aos="fade-left">
+          
+          <!-- Metadata Card -->
+          <div class="glass-card" style="padding: 2.5rem; display: flex; flex-direction: column; gap: 2rem;">
+            <div>
+              <h4 style="font-family: var(--font-headings); font-weight: 600; font-size: 1rem; text-transform: uppercase; color: var(--text-muted); letter-spacing: 0.05em; margin-bottom: 1rem;">Tech Stack used</h4>
+              <div id="project-tech-tags" style="display: flex; gap: 0.6rem; flex-wrap: wrap;">
+                <!-- Loaded dynamically -->
+              </div>
+            </div>
+
+            <!-- Action Buttons -->
+            <div style="display: flex; flex-direction: column; gap: 1rem; border-top: 1px solid var(--border-color); padding-top: 1.75rem;">
+              <a id="project-live-btn" href="#" target="_blank" class="btn btn-primary" style="width: 100%;">
+                <span>Visit Live Site</span> <i data-lucide="external-link" style="width: 16px; height: 16px;"></i>
+              </a>
+              <a id="project-code-btn" href="#" target="_blank" class="btn btn-secondary" style="width: 100%;">
+                <span>View Source Code</span> <i data-lucide="github" style="width: 16px; height: 16px;"></i>
+              </a>
+            </div>
+          </div>
+
+        </aside>
+
+      </div>
+      
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <a href="index.html" class="logo">Saurabh<span>.</span><span class="logo-dot"></span></a>
+          <p class="footer-desc">Building elegant, high-performance web applications with a focus on clean code and exceptional user experience.</p>
+          <div class="social-links">
+            <a href="https://github.com/saurabh-9528" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/saurabh-tiwari-013780248" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="mailto:saurabhtiwari759901@gmail.com" class="social-icon" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="skills.html" class="footer-link">Skills</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-nav-title">Stay Updated</h4>
+          <p class="footer-desc">Subscribe to my newsletter for the latest coding tutorials, web dev articles, and insights.</p>
+          <form class="newsletter-form" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+            <input type="email" name="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email Address">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saurabh. All rights reserved.</p>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project-detail.js"></script>
+
+</body>
+</html>

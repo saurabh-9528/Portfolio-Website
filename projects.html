@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore a collection of Saurabh's projects, web applications, local tools, and open source utilities.">
+  <title>Projects | Saurabh - Portfolio</title>
+  
+  <!-- Favicon Set -->
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Open Graph / Facebook -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://saurabh-9528.github.io/Portfolio/projects.html">
+  <meta property="og:title" content="Projects | Saurabh - Portfolio">
+  <meta property="og:description" content="Explore a collection of Saurabh's projects, web applications, local tools, and open source utilities.">
+  <meta property="og:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://saurabh-9528.github.io/Portfolio/projects.html">
+  <meta name="twitter:title" content="Projects | Saurabh - Portfolio">
+  <meta name="twitter:description" content="Explore a collection of Saurabh's projects, web applications, local tools, and open source utilities.">
+  <meta name="twitter:image" content="https://saurabh-9528.github.io/Portfolio/assets/profile.jpg">
+
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <script src="https://unpkg.com/lucide@0.469.0"></script>
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+
+
+  <!-- Plausible Analytics (Alternative) -->
+  <!-- <script defer data-domain="saurabh.dev" src="https://plausible.io/js/script.js"></script> -->
+</head>
+<body>
+
+  <!-- Preloader Screen -->
+  <div class="preloader">
+    <div class="preloader-spinner"></div>
+  </div>
+
+  <!-- Background Blobs -->
+  <div class="blur-blob blob-primary"></div>
+  <div class="blur-blob blob-secondary"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo">
+        Saurabh<span>.</span><span class="logo-dot"></span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About</a>
+        <a href="skills.html" class="nav-link">Skills</a>
+        <a href="projects.html" class="nav-link active">Projects</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <button class="theme-toggle-btn" aria-label="Toggle light/dark theme">
+          <i data-lucide="moon" class="moon-icon"></i>
+          <i data-lucide="sun" class="sun-icon"></i>
+        </button>
+        <button class="mobile-nav-toggle" aria-label="Toggle mobile menu">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <section class="section projects-section">
+      <div class="container">
+        
+        <!-- Header -->
+        <div class="section-title-wrap">
+          <span class="section-subtitle">My Portfolio</span>
+          <h1 class="section-title">Featured <span>Projects</span></h1>
+        </div>
+
+        <!-- Filter Navigation -->
+        <div class="filter-nav-wrap" style="display: flex; justify-content: center; margin-bottom: 4rem;" data-aos="fade-up">
+          <div class="filter-buttons-container glass-card" style="padding: 0.4rem; border-radius: 40px; display: inline-flex; gap: 0.5rem; border-color: var(--border-color);">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="web">Web Apps</button>
+            <button class="filter-btn" data-filter="tools">Tools</button>
+            <button class="filter-btn" data-filter="open-source">Open Source</button>
+          </div>
+        </div>
+
+        <!-- Grid Cards -->
+        <div class="projects-grid" id="projects-grid" style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 2.5rem;">
+          <!-- Dynamically loaded from DB -->
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-info">
+          <a href="index.html" class="logo">Saurabh<span>.</span><span class="logo-dot"></span></a>
+          <p class="footer-desc">Building elegant, high-performance web applications with a focus on clean code and exceptional user experience.</p>
+          <div class="social-links">
+            <a href="https://github.com/saurabh-9528" target="_blank" class="social-icon" aria-label="GitHub"><i data-lucide="github"></i></a>
+            <a href="https://linkedin.com/in/saurabh-tiwari-013780248" target="_blank" class="social-icon" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            <a href="mailto:saurabhtiwari759901@gmail.com" class="social-icon" aria-label="Email"><i data-lucide="mail"></i></a>
+          </div>
+        </div>
+        
+        <div class="footer-nav">
+          <h4 class="footer-nav-title">Quick Links</h4>
+          <ul class="footer-links">
+            <li><a href="index.html" class="footer-link">Home</a></li>
+            <li><a href="about.html" class="footer-link">About</a></li>
+            <li><a href="skills.html" class="footer-link">Skills</a></li>
+            <li><a href="projects.html" class="footer-link">Projects</a></li>
+            <li><a href="blog.html" class="footer-link">Blog</a></li>
+            <li><a href="contact.html" class="footer-link">Contact</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-newsletter">
+          <h4 class="footer-nav-title">Stay Updated</h4>
+          <p class="footer-desc">Subscribe to my newsletter for the latest coding tutorials, web dev articles, and insights.</p>
+          <form class="newsletter-form" action="https://formspree.io/f/YOUR_FORMSPREE_FORM_ID" method="POST">
+            <input type="email" name="email" placeholder="Your Email Address" class="newsletter-input" required aria-label="Email Address">
+            <button type="submit" class="newsletter-btn" aria-label="Subscribe">
+              <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+      
+      <div class="footer-bottom">
+        <p>&copy; 2026 Saurabh. All rights reserved.</p>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor"></div>
+  <div class="custom-cursor-dot"></div>
+
+  <!-- Style Additions for Projects filtering, hover layers, and tags -->
+  <style>
+    /* Filter Tab styling */
+    .filter-btn {
+      padding: 0.75rem 1.5rem;
+      border-radius: 30px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      cursor: pointer;
+      color: var(--text-secondary);
+      transition: background-color var(--transition-fast), color var(--transition-fast);
+    }
+    
+    .filter-btn.active, .filter-btn:hover {
+      background-color: var(--accent);
+      color: #fff;
+    }
+    
+    /* Project Tag badges */
+    .project-tag {
+      background-color: var(--bg-tertiary);
+      border: 1px solid var(--border-color);
+      color: var(--text-secondary);
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 0.3rem 0.8rem;
+      border-radius: 30px;
+    }
+    
+    /* Hover Overlays */
+    .project-hover-overlay {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(11, 15, 25, 0.7);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      opacity: 0;
+      transition: opacity var(--transition-normal);
+      pointer-events: none;
+    }
+    
+    .project-card:hover .project-hover-overlay {
+      opacity: 1;
+    }
+    
+    .overlay-cta {
+      color: #fff;
+      font-family: var(--font-headings);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 0.75rem 1.5rem;
+      border: 2px solid #fff;
+      border-radius: 30px;
+      transform: translateY(15px);
+      transition: transform var(--transition-normal);
+    }
+    
+    .project-card:hover .overlay-cta {
+      transform: translateY(0);
+    }
+    
+    /* Filtering Transition classes */
+    .project-card {
+      transition: opacity 0.3s ease, transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+    }
+    .project-card.filtering-out {
+      opacity: 0;
+      transform: scale(0.9) translateY(15px);
+    }
+    .project-card.filtering-in {
+      animation: scaleIn 0.3s forwards ease-out;
+    }
+    
+    @media screen and (max-width: 992px) {
+      .projects-grid {
+        grid-template-columns: repeat(2, 1fr) !important;
+        gap: 2rem !important;
+      }
+    }
+    
+    @media screen and (max-width: 650px) {
+      .projects-grid {
+        grid-template-columns: 1fr !important;
+      }
+      .filter-buttons-container {
+        flex-wrap: wrap;
+        justify-content: center;
+        border-radius: 20px !important;
+        padding: 0.6rem !important;
+      }
+      .filter-btn {
+        padding: 0.5rem 1rem;
+      }
+    }
+  </style>
+
+  <!-- Scripts -->
+  <script src="js/config.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/project-filter.js"></script>
+  <script>
+    document.addEventListener('DOMContentLoaded', () => {
+      const grid = document.getElementById('projects-grid');
+      if (!grid) return;
+
+      grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 3rem; color: var(--text-secondary);">Loading projects...</div>';
+
+      fetch((window.API_BASE || '') + '/api/projects')
+        .then(response => {
+          if (!response.ok) throw new Error('Failed to fetch projects');
+          return response.json();
+        })
+        .then(projects => {
+          grid.innerHTML = '';
+          if (projects.length === 0) {
+            grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 3rem; color: var(--text-secondary);">No projects found in database.</div>';
+            return;
+          }
+
+          projects.forEach((project, index) => {
+            const card = document.createElement('div');
+            card.className = 'project-card glass-card';
+            card.setAttribute('data-category', project.filterCategory);
+            card.setAttribute('data-aos', 'fade-up');
+            if (index > 0) {
+              card.setAttribute('data-aos-delay', (index * 100).toString());
+            }
+            card.style.display = 'block';
+
+            const techTags = project.tech.map(t => `<span class="project-tag">${t}</span>`).join('');
+
+            card.innerHTML = `
+              <a href="project-detail.html?id=${project.id}" style="display: block;">
+                <div class="project-card-image-wrap" style="position: relative; height: 200px; background: ${project.bgGradient}; display: flex; align-items: center; justify-content: center; color: #fff; overflow: hidden;">
+                  <i data-lucide="${project.icon}" style="width: 54px; height: 54px; filter: drop-shadow(0 4px 6px rgba(0,0,0,0.15));"></i>
+                  <div class="project-hover-overlay">
+                    <span class="overlay-cta">View Case Study</span>
+                  </div>
+                </div>
+              </a>
+              <div class="project-card-info" style="padding: 2rem;">
+                <h3 class="project-card-title" style="font-family: var(--font-headings); font-size: 1.3rem; font-weight: 600; margin-bottom: 0.75rem;">
+                  <a href="project-detail.html?id=${project.id}">${project.title}</a>
+                </h3>
+                <p class="project-card-desc" style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1.5rem; height: 4.8rem; overflow: hidden; line-height: 1.6;">
+                  ${project.subtitle}
+                </p>
+                <div class="project-card-tags" style="display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 1.5rem;">
+                  ${techTags}
+                </div>
+                <div class="project-card-links" style="display: flex; justify-content: space-between; align-items: center; border-top: 1px solid var(--border-color); padding-top: 1.25rem;">
+                  <a href="${project.liveUrl}" class="project-link demo-link" style="color: var(--accent); font-weight: 600; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem;" ${project.liveUrl === '#' ? 'onclick="event.preventDefault()"' : 'target="_blank"'}>
+                    Live Demo <i data-lucide="external-link" style="width: 14px; height: 14px;"></i>
+                  </a>
+                  <a href="${project.codeUrl}" class="project-link code-link" style="color: var(--text-secondary); font-weight: 500; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.9rem;" ${project.codeUrl === '#' ? 'onclick="event.preventDefault()"' : 'target="_blank"'}>
+                    Source <i data-lucide="github" style="width: 14px; height: 14px;"></i>
+                  </a>
+                </div>
+              </div>
+            `;
+            grid.appendChild(card);
+          });
+
+          // Initialize Lucide icons on dynamic content
+          if (typeof lucide !== 'undefined') {
+            lucide.createIcons();
+          }
+
+          // Refresh AOS scroll animation
+          if (typeof AOS !== 'undefined') {
+            AOS.refresh();
+          }
+
+          // Bind categories filtering triggers
+          if (window.initProjectFilters) {
+            window.initProjectFilters();
+          }
+        })
+        .catch(err => {
+          console.error(err);
+          grid.innerHTML = '<div style="grid-column: 1/-1; text-align: center; padding: 3rem; color: #ef4444;">Error loading projects. Check database server connection.</div>';
+        });
+    });
+  </script>
+</body>
+</html>

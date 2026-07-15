@@ -1,0 +1,126 @@
+/* --- Media Queries --- */
+
+/* --- Tablets and Small Laptops (under 1024px) --- */
+@media screen and (max-width: 1024px) {
+  html {
+    font-size: 15px;
+  }
+  
+  .container {
+    padding: 0 1.5rem;
+  }
+  
+  .footer-top {
+    grid-template-columns: 1.5fr 1fr;
+    gap: 3rem;
+  }
+  
+  .footer-newsletter {
+    grid-column: span 2;
+    max-width: 500px;
+  }
+}
+
+/* --- Mobile / Small Tablets (under 768px) --- */
+@media screen and (max-width: 768px) {
+  html {
+    font-size: 14px;
+  }
+
+  .section {
+    padding: 5rem 0 3rem;
+  }
+  
+  .section-title {
+    font-size: 2.1rem;
+  }
+  
+  /* Responsive Sticky Navbar */
+  .mobile-nav-toggle {
+    display: block;
+  }
+  
+  .nav-links {
+    position: fixed;
+    top: 0;
+    right: -100%;
+    width: 280px;
+    height: 100vh;
+    background-color: var(--bg-secondary);
+    border-left: 1px solid var(--border-color);
+    box-shadow: -10px 0 30px rgba(0, 0, 0, 0.25);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 8rem 3rem 3rem;
+    gap: 2rem;
+    transition: right var(--transition-normal);
+    z-index: 999;
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+  }
+  
+  body.mobile-nav-active .nav-links {
+    right: 0;
+  }
+  
+  .nav-link {
+    font-size: 1.2rem;
+    width: 100%;
+  }
+  
+  /* Footer responsive adjustments */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+  
+  .footer-newsletter {
+    grid-column: span 1;
+  }
+  
+  .footer-bottom {
+    flex-direction: column;
+    gap: 1.5rem;
+    text-align: center;
+  }
+  
+  .footer-bottom-links {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+  
+  /* Cursor should be hidden on touch devices */
+  .custom-cursor, .custom-cursor-dot {
+    display: none !important;
+  }
+}
+
+/* --- Extra Small Devices (under 480px) --- */
+@media screen and (max-width: 480px) {
+  html {
+    font-size: 13px;
+  }
+  
+  .section-title {
+    font-size: 1.8rem;
+  }
+  
+  .btn {
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+  }
+  
+  .nav-container {
+    padding: 0 1rem;
+  }
+  
+  .nav-links {
+    width: 100%;
+    padding: 8rem 2rem 2rem;
+  }
+  
+  .nav-actions {
+    gap: 1rem;
+  }
+}
